@@ -1,0 +1,19 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Thu, 31 Dec 2026 17:44:14 +0000
+Label: Umfa
+Origin: Umfa
+Suite: stable
+MD5Sum:
+ 62c2f566ee98e0fe073d4fed06cf37c4             5638 main/binary-amd64/Packages
+ 3ceee703f4b0980b171ef0c0f387d305             1906 main/binary-amd64/Packages.gz
+SHA1:
+ 8cb00dabf9a2b17e52ed7580ec0b1fc79e81677c             5638 main/binary-amd64/Packages
+ e398aeb99d8420bf3331a0b5c9541c3174fb2912             1906 main/binary-amd64/Packages.gz
+SHA256:
+ 8f36f196fee8a7808660a1efc70ba5025bd16b13cc60736c398ece925ccefb1e             5638 main/binary-amd64/Packages
+ cef88246aeeb416ebf8e590b06eddd3f2ba70754e855a402c9ac5e0adc794cd9             1906 main/binary-amd64/Packages.gz
+SHA512:
+ 29478bb1b87f47010667343aeecc99d167f23875426fe5b2e839b60c355783977b0e679d79fd216b836058a24d2f8a5234fe53daefc4038255a6a0fd90b87374             5638 main/binary-amd64/Packages
+ 6584390c4e0bb4d96d7036d05e0ea468131f25b42b74d1d77b8d3f9eaaf1cc187d85c041473f3c1a4ce74810de5d700776ad7ae004a31bcbb8089d808c5086c0             1906 main/binary-amd64/Packages.gz

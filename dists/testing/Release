@@ -1,0 +1,19 @@
+Architectures: amd64
+Codename: testing
+Components: main
+Date: Thu, 31 Dec 2026 17:44:14 +0000
+Label: Umfa
+Origin: Umfa
+Suite: testing
+MD5Sum:
+ f169837f2c5ed7d1bceda94e3503edbe             5642 main/binary-amd64/Packages
+ 866b83238b0170a0ddf726bd656ed398             1906 main/binary-amd64/Packages.gz
+SHA1:
+ 12be8e63929444dc16199d11b6bedf09640d41d5             5642 main/binary-amd64/Packages
+ bc3f89dc55454547815e27c323513bf3f8d51342             1906 main/binary-amd64/Packages.gz
+SHA256:
+ 75557b9f8bf4cee09f2718df266089fd22a36be0cdf7a16cf98de073c7859a59             5642 main/binary-amd64/Packages
+ 1b86e719a890264344a922cbc3e66616e0558989e1f2c4379516f040b882ef17             1906 main/binary-amd64/Packages.gz
+SHA512:
+ 2d85291b0c08afbbb53e344c474cc9ca4dbcbecba86b897dc41daba51910e41695b8095e24a66a4ba02315683fb84530f067324a1c12cd76f862d5ae6e55e9b9             5642 main/binary-amd64/Packages
+ a831f15358a7e9354e29007d4e95c8772ab4bf0d5b6d63af102949070b2e8667e00d61fa86a78f486821333c413a1524104ea36040e0b7df47f68cde8cce8004             1906 main/binary-amd64/Packages.gz
